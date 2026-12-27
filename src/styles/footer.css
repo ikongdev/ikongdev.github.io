@@ -1,0 +1,70 @@
+.footer {
+  margin-inline: var(--gutter);
+  border-top: 1px solid var(--line);
+  padding: 14px 0 40px;
+}
+
+.footer-name {
+  /* Keep wider fallback glyphs inside the footer while DM Sans loads. */
+  overflow: clip;
+  background: linear-gradient(#ce1522, #4a0912);
+  background-clip: text;
+  color: transparent;
+  font: 700 22.9167cqw / 0.86 'DM Sans Variable', 'DM Sans', sans-serif;
+  letter-spacing: 0.009em;
+}
+
+.footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 50px;
+  margin-top: 30px;
+  line-height: 21px;
+}
+
+.footer-row p {
+  color: var(--secondary);
+}
+
+.footer-row a {
+  flex-shrink: 0;
+  width: 155px;
+  min-height: 48px;
+  gap: 9px;
+  border: 1px solid var(--outline);
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.footer-row .icon {
+  width: 0.875em;
+}
+
+@media (max-width: 899px) {
+  .footer {
+    padding-block: 11px 18px;
+  }
+
+  .footer-name {
+    font-size: 22.0513cqw;
+    letter-spacing: 0.01em;
+  }
+
+  .footer-row {
+    min-height: 42px;
+    margin-top: 19px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .footer-row a {
+    width: 120px;
+    min-height: 38px;
+    font-size: 13px;
+    line-height: 17px;
+  }
+}

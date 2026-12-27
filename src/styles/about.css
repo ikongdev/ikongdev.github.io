@@ -1,0 +1,196 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: 485fr 585fr 370fr;
+  border-bottom: 1px solid var(--line);
+}
+
+.about {
+  padding: 46px 3.0556cqw 52px 3.3333cqw;
+}
+
+.about h2, .skills h2, .hobby {
+  font-family: 'DM Sans Variable', 'DM Sans', sans-serif;
+}
+
+.about h2, .skills h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.2222cqw, 32px);
+  font-weight: 500;
+  line-height: 1.125;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.about-intro, .university {
+  color: var(--secondary);
+  font-weight: 400;
+}
+
+.about-intro {
+  margin-top: 39px;
+  width: 98.47%;
+  font-size: clamp(15px, 1.25cqw, 18px);
+  line-height: 1.5;
+  letter-spacing: -0.006em;
+}
+
+.education {
+  margin-top: 37px;
+  border-top: 1px solid var(--line);
+  padding-top: 31px;
+}
+
+.education h3, .learning h2, .learning h3 {
+  margin: 0;
+  font: 400 14px / 18px var(--mono);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+.education h3 {
+  color: var(--red);
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.degree {
+  margin-top: 13px;
+  font-size: clamp(19px, 1.6cqw, 23px);
+  line-height: 1.26;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.university {
+  margin-top: 14px;
+  font-size: clamp(14px, 1.181cqw, 17px);
+  line-height: 1.412;
+  white-space: pre-wrap;
+}
+
+.learning {
+  padding: 51px 2.2917cqw 40px;
+  background: linear-gradient(to right, #a31520, #660913 55%, #30050b);
+}
+
+.learning-topic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 24px;
+  padding-right: 8px;
+  font: 400 min(4.5833cqw, 66px) / 1.2273 'Anton', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.learning-topic img {
+  display: block;
+  width: min(3.8194cqw, 55px);
+  height: auto;
+  margin-top: 8px;
+}
+
+/* The mobile export includes a red backing. Blend it into the wider tablet gradient. */
+@media (min-width: 480px) and (max-width: 899px) {
+  .learning {
+    isolation: isolate;
+  }
+
+  .learning-topic img {
+    filter: contrast(1.25) brightness(0.96);
+    mix-blend-mode: lighten;
+  }
+}
+
+.learning h3 {
+  margin-top: 49px;
+  padding-top: 39px;
+  border-top: 1px solid #c9555d;
+}
+
+.hobby {
+  margin-top: 28px;
+  font-size: clamp(19px, 1.8056cqw, 26px);
+  line-height: 1.2308;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 899px) {
+  .about-layout {
+    display: block;
+  }
+
+  .about, .skills {
+    margin-inline: var(--gutter);
+  }
+
+  .about {
+    padding: 32px 0 35px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .about h2, .skills h2 {
+    line-height: 30px;
+  }
+
+  .about-intro {
+    margin-top: 23px;
+    width: calc(100% - 2px);
+    font-size: 16px;
+  }
+
+  .education {
+    margin-top: 32px;
+    padding-top: 22px;
+  }
+
+  .education h3 {
+    font-size: 13px;
+    line-height: 17px;
+  }
+
+  .degree {
+    margin-top: 11px;
+    font-size: 20px;
+    line-height: 25px;
+  }
+
+  .university {
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 21px;
+  }
+
+  .learning {
+    padding: 20px var(--gutter) 34px;
+  }
+
+  .learning h2, .learning h3 {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .learning-topic {
+    margin-top: 4px;
+    padding-right: 9px;
+    font-size: 35px;
+    line-height: 43px;
+  }
+
+  .learning-topic img {
+    width: 37px;
+    margin-top: -14px;
+  }
+
+  .learning h3 {
+    margin-top: 16px;
+    padding-top: 18px;
+  }
+
+  .hobby {
+    margin-top: 14px;
+    font-size: 19px;
+    line-height: 23px;
+  }
+}

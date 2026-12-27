@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>JR</title>
+  <rect width="64" height="64" rx="12" fill="#080708"/>
+  <g fill="#ef3742" transform="translate(5 2) scale(.94) skewX(-7)">
+    <path d="M7 10h32v10H29v18c0 10-6 16-16 16H6V44h7c4 0 6-2 6-6V20H7z"/>
+    <path d="M35 10h9c10 0 16 6 16 15 0 6-3 11-9 13l10 16H49L40 38v16H28c3-4 5-9 5-16V23h7v7h4c4 0 6-2 6-5s-2-5-6-5h-9z"/>
+  </g>
+</svg>

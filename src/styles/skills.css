@@ -1,0 +1,80 @@
+.skills {
+  border-left: 1px solid var(--line);
+  padding: 46px 2.8472cqw 52px 2.9167cqw;
+}
+
+.skill-list {
+  margin: 32px 0 0;
+  font-size: clamp(14px, 1.181cqw, 17px);
+  line-height: 1.2941;
+}
+
+.skill-list > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 57px;
+  padding-block: 7px;
+  border-bottom: 1px solid var(--line);
+}
+
+.skill-list dd {
+  margin: 0;
+  color: var(--secondary);
+  font-weight: 400;
+  text-align: right;
+}
+
+.technology-icons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 27px;
+  min-height: 34px;
+}
+
+.technology-icons img {
+  display: block;
+}
+
+/* Keep the Figma glyph widths and omit the two background pixels on each side of Java. */
+[data-technology="figma"], [data-technology="java"] {
+  display: grid;
+  place-items: center;
+  width: 21px;
+}
+
+[data-technology="java"] img {
+  width: 21px;
+  height: 28px;
+  object-fit: none;
+}
+
+@media (max-width: 899px) {
+  .skills {
+    padding: 30px 0 37px;
+    border-left: 0;
+  }
+
+  .skill-list {
+    margin-top: 21px;
+    line-height: 18px;
+  }
+
+  .skill-list > div {
+    min-height: 43px;
+  }
+
+  .technology-icons {
+    margin-top: 25px;
+  }
+
+  [data-technology="figma"], [data-technology="java"], [data-technology="java"] img {
+    width: 17px;
+  }
+
+  [data-technology="java"] img {
+    height: 23px;
+  }
+}

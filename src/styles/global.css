@@ -1,0 +1,75 @@
+@import './fonts.css';
+
+:root {
+  --canvas: #080708;
+  --paper: #f8f5f2;
+  --secondary: #c1bcbe;
+  --red: #ef3742;
+  --line: #3b3032;
+  --action: #c61828;
+  --outline: #8c7779;
+  --display: 'Bebas Neue', sans-serif;
+  --mono: 'DM Mono', monospace;
+  --gutter: 3.3333%;
+  --masthead-height: clamp(76px, 6.5278cqw, 106px);
+  background: var(--canvas);
+  color: var(--paper);
+  font: 500 1rem 'DM Sans', sans-serif;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, p, h1, ul {
+  margin: 0;
+}
+
+#home {
+  container-type: inline-size;
+  max-width: 1680px;
+  margin-inline: auto;
+}
+
+button, a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
+button:disabled {
+  opacity: 1;
+  -webkit-text-fill-color: currentColor;
+}
+
+.icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: center / contain no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+a:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 2px;
+}
+
+@media (max-width: 899px) {
+  :root {
+    --gutter: 4.8718%;
+  }
+}

@@ -1,0 +1,122 @@
+.masthead nav a {
+  position: relative;
+}
+
+.masthead nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 15%;
+  width: 70%;
+  height: 1px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.masthead nav a:focus-visible::after,
+[data-pointer-effects] .masthead nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.cursor-dot {
+  display: none;
+  position: fixed;
+  inset: -4px auto auto -4px;
+  width: 8px;
+  height: 8px;
+  z-index: 10;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cursor-dot::before {
+  content: '';
+  display: block;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+[data-pointer-effects] .cursor-dot.visible {
+  display: block;
+}
+
+.cursor-dot.expanded::before {
+  scale: 1.8;
+  opacity: 0.55;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .masthead nav a::after {
+    transition: transform 250ms ease;
+  }
+
+  .cursor-dot::before {
+    transition: scale 180ms ease, opacity 180ms ease;
+  }
+
+  .masthead nav a, .socials a, .contact-socials a, .contact-email {
+    transition: color 220ms ease;
+  }
+
+  :is(.actions a, .project-links a, .footer-row a, .contact-form button:enabled) {
+    translate: var(--pull, none);
+    transition: translate 170ms ease-out, scale 140ms ease,
+      background-color 250ms ease, color 250ms ease, border-color 250ms ease;
+  }
+
+  :is(.actions a, .project-links a, .footer-row a, .contact-form button:enabled):active {
+    scale: 0.975;
+  }
+
+  .learning-topic img {
+    animation: react-orbit 42s linear infinite paused;
+  }
+
+  /* Blend the exported logo's red backing into the original panel as it turns. */
+  .learning {
+    isolation: isolate;
+  }
+
+  .learning-topic img.rotating {
+    animation-play-state: running;
+    filter: contrast(1.35) brightness(0.96);
+    mix-blend-mode: lighten;
+  }
+}
+
+@keyframes react-orbit {
+  to { transform: rotate(1turn); }
+}
+
+[data-pointer-effects] :is(.socials a, .contact-socials a, .contact-email):hover {
+  color: var(--red);
+}
+
+[data-pointer-effects] :is(.actions a:first-child, .project-links a:first-child, .contact-form button:enabled):hover {
+  background-color: #dc2031;
+}
+
+[data-pointer-effects] :is(.actions a[download], .project-links a + a, .footer-row a):hover {
+  background-color: #ef374215;
+  border-color: var(--red);
+}
+
+[data-pointer-effects] .project-preview img {
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-pointer-effects] .project-card:hover .project-preview img {
+  transform: scale(1.05);
+}
+
+[data-pointer-effects] .technology-icons picture,
+[data-pointer-effects] .footer-row .icon {
+  transition: transform 280ms ease-out;
+}
+
+[data-pointer-effects] .technology-icons picture:hover,
+[data-pointer-effects] .footer-row a:hover .icon {
+  transform: translateY(-3px);
+}
